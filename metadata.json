@@ -1,0 +1,6 @@
+{
+  "name": "MediVault AI",
+  "description": "Premium AI Health Companion, secure digital health records, automatic prescription extraction, and medical chatbot.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
